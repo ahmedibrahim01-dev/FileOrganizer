@@ -1,0 +1,6 @@
+organizer_log.txt
+__pycache__/
+*.pyc
+.DS_Store
+input/
+output/
